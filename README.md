@@ -1,4 +1,3 @@
-<div align="center">
 
 # Shopify Theme Detector — Find What Shopify Theme Any Store Uses
 
@@ -8,17 +7,14 @@
 [![Version](https://img.shields.io/badge/Version-3.0.0-10B981?style=for-the-badge)](./CHANGELOG.md)
 [![Price](https://img.shields.io/badge/100%25_Free-No_Signup_Required-0EA5E9?style=for-the-badge)](https://storegains.com/merchant-tool/shopify-theme-detector/)
 
-<br />
 
 ### 🚀 **[Try the Free Shopify Theme Detector Live →](https://storegains.com/merchant-tool/shopify-theme-detector/)**
 *No account signup. No bloated Chrome extension. Works instantly on desktop & mobile.*
 
-<br />
 
 <!-- Optional: Upload a screenshot or GIF to assets/ and uncomment the line below -->
 <!-- ![Shopify Theme Detector Preview](./assets/spotlight-result-card.png) -->
 
-</div>
 
 ---
 
@@ -117,9 +113,7 @@ Ran into a tricky Shopify store that didn't detect as expected, or have an idea 
 
 ---
 
-<div align="center">
 
 Built for Shopify merchants, agencies, and builders by **[StoreGains](https://storegains.com/)**  
 **[Detect a Shopify Theme Now →](https://storegains.com/merchant-tool/shopify-theme-detector/)**
 
-</div>

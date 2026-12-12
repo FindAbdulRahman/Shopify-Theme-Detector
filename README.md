@@ -78,7 +78,7 @@ Paste any public Shopify store link (even a deep product or collection URL—v3.
 
 ## Deep-Dive Guides & Documentation
 
-Explore our research guides inside the [`/docs`](./docs) directory:
+Explore our research guides inside the [`/docs`](https://github.com/FindAbdulRahman/Shopify-Theme-Detector/tree/main/docs) directory:
 
 * 📘 **[How Shopify Theme Detection Works](./docs/how-shopify-theme-detection-works.md)** — Understanding `Shopify.theme`, `schema_name`, `theme_store_id`, and headless storefronts.
 * 🏆 **[Top Shopify Brands & What Themes They Use](./docs/top-shopify-brands-themes-list.md)** — Breakdown of themes powering iconic DTC stores like Gymshark, ColourPop, Allbirds, and more.

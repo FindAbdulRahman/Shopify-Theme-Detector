@@ -112,8 +112,8 @@ Yes—100% free with no account registration, no email gate, and no daily paywal
 ## Feedback & Edge-Case Reporting
 
 Ran into a tricky Shopify store that didn't detect as expected, or have an idea for a new data point?
-* 🐛 **[Report an Undetected Store](../../issues/new?template=report-undetected-store.md)**
-* ✨ **[Request a Feature](../../issues/new?template=feature-request.md)**
+* 🐛 **[Report an Undetected Store](https://github.com/FindAbdulRahman/Shopify-Theme-Detector/issues/new?template=report-undetected-store.md)**
+* ✨ **[Request a Feature](https://github.com/FindAbdulRahman/Shopify-Theme-Detector/issues/new?template=feature-request.md)**
 
 ---
 
